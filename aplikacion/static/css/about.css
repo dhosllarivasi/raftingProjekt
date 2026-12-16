@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Asap+Sharp:ital,wght@0,100..900;1,100..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap");
+:root{
+    --forest:#173d36;
+    --teal:#287f78;
+    --sage:#91b6a2;
+    --sand:#c6a77b;
+    --cream:#f5f1e8;
+    --title-text:"Cormorant Garamond", sans-serif;
+    --text:"DM Sans", sans-serif;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+.navbar {
+    color:var(--sage);
+    background-color:var(--forest);
+    font-family:var(--title-text);
+    text-color:var(--forest);
+}
+.navbar-expand-lg{
+  color:var(--forest);
+}
+
+.btn {
+  /* border-radius: 999px; */
+  padding: 0.60rem 1.25rem;
+  font-weight: 700;
+}
+
+.btn-primary{
+  --bs-btn-bg: var(--forest);
+  --bs-btn-border-color: var(--forest);
+  --bs-btn-hover-bg: var(--sage);
+  --bs-btn-hover-border-color: var(--sage);
+  --bs-btn-active-bg: var(--forest);
+  --bs-btn-active-border-color: var(--forest);
+}
+.carousel-caption{
+  background-color: #173d36;
+}
+.about-vjosa{
+  font-family: var(--text);
+}
+#wild{
+  font-family: var(--title-text);
+}
+.card{
+  font-family: var(--title-text);
+
+}
+#nature,#park,#adventure{
+  font-family: var(--title-text);
+}
